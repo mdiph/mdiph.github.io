@@ -6,8 +6,6 @@ tags: [BytePlus, ECS, Cloud, Linux]
 image: /assets/img/posts/byteplus-deploy-ecs/capture0.jpeg   
 alt: "Deploying compute service on BytePlus"
 description: "Quick guide on how to deploy your first ECS on BytePlus"
-learning: true
-course: "BytePlus"
 pin: false
 ---
 

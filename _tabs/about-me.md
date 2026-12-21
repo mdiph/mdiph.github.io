@@ -1,6 +1,6 @@
 ---
 icon: fas fa-user
-order: 2
+order: 3
 comments: true
 ---
 
