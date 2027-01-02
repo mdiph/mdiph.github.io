@@ -1,6 +1,6 @@
 ---
 title: "Running AI Locally on Your Own Machine"
-date: 2026-12-27 14:22:00 +0700
+date: 2027-01-02 20:47:00 +0700
 categories: [Guide]
 tags: [Linux, Local, AI]
 image: /assets/img/posts/running-local-ai-with-ollama/banner.webp
