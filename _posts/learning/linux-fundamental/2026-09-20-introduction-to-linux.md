@@ -3,7 +3,7 @@ title: "Introduction to Linux"
 date: 2026-09-20 15:00:00 +0700
 categories: [Guide]
 tags: [Linux]
-image: /assets/img/posts/introduction-to-linux/capture0.jpeg
+image: /assets/img/posts/introduction-to-linux/capture0.webp
 alt: "Tux with different kinds of distros"
 description: "Introduction to Linux and how to navigate it"
 learning: true

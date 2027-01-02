@@ -3,7 +3,7 @@ title: "JETData.AI Training - Advance 1"
 date: 2026-02-4 02:54:00 +0700
 categories: [Guide]
 tags: [AI, AI Agent, N8N, API]
-image: /assets/img/posts/jetdata-training/banner.png
+image: /assets/img/posts/jetdata-training/banner.webp
 alt: "Final Assignment Write Up"
 description: "Final Assignment Write Up for Completing JETData.AI - Advance 1 Training."
 pin: false
@@ -31,7 +31,7 @@ A Quick explanation for JETData.AI Basics UI Navigation.
 
 ### Login Page & Main Page
 
-![Login Page](/assets/img/posts/jetdata-training/jetdata-loginpage.png){: width="500" height="400"}
+![Login Page](/assets/img/posts/jetdata-training/jetdata-loginpage.webp){: width="500" height="400"}
 _JETData.AI Login Page_
 
 
@@ -39,7 +39,7 @@ You can login to JETData.AI using Google or Microsoft account, but I will login 
 
 What is Site ID?, Site ID is a identification for login with your username and password, it can be like company name, or anything.
 
-![Main Page](/assets/img/posts/jetdata-training/jetdata-mainpage.png){: width="500" height="400"}
+![Main Page](/assets/img/posts/jetdata-training/jetdata-mainpage.webp){: width="500" height="400"}
 _JETData.AI Main Page_
 
 After you login into JETData.AI, you will see the main page. This page contains several button like:
@@ -73,40 +73,40 @@ Below are the 3 solution that I made using JETData.AI and n8n for the final of t
 
 The very first steps to creating any form is creating new App. App in JetData is like a directory, where the inside of App is the form. **So in short App, group Forms together**
 
-![Create New App](/assets/img/posts/jetdata-training/activityreport1.png){: width="250" height=""}
+![Create New App](/assets/img/posts/jetdata-training/activityreport1.webp){: width="250" height=""}
 _Create New App Window_
 
 After creating the App, we can continue with creating a new Forms, and we can choose the newly created App and create the form for that App.
 
-![Create New Form](/assets/img/posts/jetdata-training/activityreport2.png){: width="250" height=""}
+![Create New Form](/assets/img/posts/jetdata-training/activityreport2.webp){: width="250" height=""}
 _Create New Form Window_
 
 With the Form created inside the App, JETData will open a new windows to create a fields mapping. **What is fields mapping?**, fields mapping define how a field (Column) in one system or table to another field in other system.
 
-![Create Fields Mapping](/assets/img/posts/jetdata-training/activityreport3.png){: width="250" height=""}
+![Create Fields Mapping](/assets/img/posts/jetdata-training/activityreport3.webp){: width="250" height=""}
 _Create Fields Mapping for Activity Report_
 
 I've created the fields mapping for the acivity report OCR, after that you can start adding record inside the form with the ```Add Record``` button, and the add record will prompt you to insert the value you've put inside the fields mapping.
 
-![Add Record Activity Report](/assets/img/posts/jetdata-training/activityreport4.png){: width="250" height=""}
+![Add Record Activity Report](/assets/img/posts/jetdata-training/activityreport4.webp){: width="250" height=""}
 _Add Records Button for Activity Report_
 
-![Add Records Value Activity Report](/assets/img/posts/jetdata-training/activityreport5.png){: width="250" height=""}
+![Add Records Value Activity Report](/assets/img/posts/jetdata-training/activityreport5.webp){: width="250" height=""}
 _Add Records Value for Activity Report Item_
 
 But, instead of manually adding records and entering the value for each item. This is where we will use ```Automation``` from JETData.AI that will do a HTTP POST request based on if the image is available or not.
 
-![Add Automation for the Form](/assets/img/posts/jetdata-training/activityreport6.png){: width="250" height=""}
+![Add Automation for the Form](/assets/img/posts/jetdata-training/activityreport6.webp){: width="250" height=""}
 _Add Automation for Activity Report_
 
 After pressing ```Add Automation``` a new window will appear, where you can configure how you want to automate your stuff, below are the automation used for Activity Report OCR where the condition will check whether if theres ```activityreport_image``` available or no in the fields, if the image is available then it will continue, if not then the automation does not run.
 
 When the automation conditions are met, then the automation will do a HTTP Request POST to n8n webhook and also send the fields of ```id_record``` and ```activityreport_image``` to the webhook.
 
-![Automation Configure](/assets/img/posts/jetdata-training/activityreport7.png){: width="250" height=""}
+![Automation Configure](/assets/img/posts/jetdata-training/activityreport7.webp){: width="250" height=""}
 _Automation Configurations_
 
-![Activity Report Automation Configuration](/assets/img/posts/jetdata-training/activityreport8.png){: width="250" height=""}
+![Activity Report Automation Configuration](/assets/img/posts/jetdata-training/activityreport8.webp){: width="250" height=""}
 _Activity Report Automation Configuration_
 
 With automation side done, we can move into the UI, with JETData.AI each form you can apply your own customized UI
@@ -115,10 +115,10 @@ by modifying the source with HTML, you can do this by right clicking the form ``
 > With Customized UI, it is Recommended to create a new FORM for UI
 {: .prompt-tip}
 
-![Edit Option on Form](/assets/img/posts/jetdata-training/activityreport9.png){: width="250" height=""}
+![Edit Option on Form](/assets/img/posts/jetdata-training/activityreport9.webp){: width="250" height=""}
 _Form Edit Options_
 
-![Customized UI Form](/assets/img/posts/jetdata-training/activityreport10.png){: width="250" height=""}
+![Customized UI Form](/assets/img/posts/jetdata-training/activityreport10.webp){: width="250" height=""}
 _Enabled Customized UI on FORM_
 
 for the source code for Activity Report you can just copy paste this to have the exact thing as me.
@@ -131,17 +131,17 @@ for the source code for Activity Report you can just copy paste this to have the
 
 With customized UI enabled, now we're done with JETData.AI side, and can move on to the n8n side. Below are all the node used for the OCR, we'll be using ```webhook, AI Agent, OpenAI, and HTTP request tool```.
 
-![Activity Report Workflow](/assets/img/posts/jetdata-training/activityreport11.png){: width="500" height=""}
+![Activity Report Workflow](/assets/img/posts/jetdata-training/activityreport11.webp){: width="500" height=""}
 _Activity Report Webhook_
 
 For the ```Webhook```, we use POST for the binary image file to be processed by the AI Agent.
 
-![Activity Report Webhook](/assets/img/posts/jetdata-training/activityreport12.png){: width="500" height=""}
+![Activity Report Webhook](/assets/img/posts/jetdata-training/activityreport12.webp){: width="500" height=""}
 _Activity Report Webhook_
 
 For the ```AI Agent```, on the prompt (User Message), we can use the actual image and the record id for the row inside the JETData.
 
-![Activity Report AI Agent](/assets/img/posts/jetdata-training/activityreport13.png){: width="500" height=""}
+![Activity Report AI Agent](/assets/img/posts/jetdata-training/activityreport13.webp){: width="500" height=""}
 _Activity Report AI Agent_
 This is for User Prompt:
 {%raw%}
@@ -236,15 +236,15 @@ run the tool searchUpdateTool
 
 When the OCR is done, then the AI Agent will use the ```searchUpdateTool``` to update the row with the value generated from the OCR.
 
-![Activity Report HTTP Request Tool](/assets/img/posts/jetdata-training/activityreport14.png){: width="500" height=""}
+![Activity Report HTTP Request Tool](/assets/img/posts/jetdata-training/activityreport14.webp){: width="500" height=""}
 _Activity Report HTTP Request Tool_
 
 And that's it!, below are the screenshot for the UI
 
-![Upload Activity Report](/assets/img/posts/jetdata-training/activityreport15.png){: width="500" height=""}
+![Upload Activity Report](/assets/img/posts/jetdata-training/activityreport15.webp){: width="500" height=""}
 _Upload Activity Report_
 
-![View All Record Activity Report](/assets/img/posts/jetdata-training/activityreport16.png){: width="500" height=""}
+![View All Record Activity Report](/assets/img/posts/jetdata-training/activityreport16.webp){: width="500" height=""}
 _View All Record Activity Report_
 
 ---
@@ -259,12 +259,12 @@ _View All Record Activity Report_
 
 Again, with every new app, we create a form for it!, one for backend form, and one for frontend form. For backend form I'll be naming it ```Bucket - Overtime``` and frontend ```UI - Overtime```.
 
-![Overtime Form](/assets/img/posts/jetdata-training/overtime1.png){: width="250" height=""}
+![Overtime Form](/assets/img/posts/jetdata-training/overtime1.webp){: width="250" height=""}
 _Overtime Form_
 
 With the form created, in the backend form, we add fields mapping that will be used for checking the eligibility and if its approved or no.
 
-![Overtime Form Fields Mapping](/assets/img/posts/jetdata-training/overtime2.png){: width="500" height=""}
+![Overtime Form Fields Mapping](/assets/img/posts/jetdata-training/overtime2.webp){: width="500" height=""}
 _Overtime Form Fields Mapping_
 
 Fields mapping are done, now we can customize the frontend form, if you want the same looking UI, you can use the same source code HTML as shown
@@ -277,17 +277,17 @@ Fields mapping are done, now we can customize the frontend form, if you want the
 
 after frontend, we want to add an automation on JETData.AI where it will do HTTP request POST to n8n.
 
-![Overtime Form Automation](/assets/img/posts/jetdata-training/overtime3.png){: width="500" height=""}
+![Overtime Form Automation](/assets/img/posts/jetdata-training/overtime3.webp){: width="500" height=""}
 _Overtime Form Automation_
 
 With the JETData side done, we move on to n8n. Inside n8n will be used to check the eligibility of the overtime that are submitted, and update the approval record.
 
-![Overtime n8n Workflow Overview](/assets/img/posts/jetdata-training/overtime4.png){: width="500" height=""}
+![Overtime n8n Workflow Overview](/assets/img/posts/jetdata-training/overtime4.webp){: width="500" height=""}
 _Overtime n8n Workflow_
 
 The n8n ```webhook``` will capture the sended HTTP Request from the automation, and will process it in the workflow.
 
-![Overtime n8n Webhook](/assets/img/posts/jetdata-training/overtime5.png){: width="500" height=""}
+![Overtime n8n Webhook](/assets/img/posts/jetdata-training/overtime5.webp){: width="500" height=""}
 _Overtime n8n Webhook_
 
 Inside the ```AI agent```, we will give the AI agent a prompt that will use the specified value:
@@ -314,28 +314,28 @@ First check the eligibility of the activity report with Overtime Eligibility Che
 ```
 {%endraw%}
 
-![Overtime n8n AI Agent](/assets/img/posts/jetdata-training/overtime6.png){: width="500" height=""}
+![Overtime n8n AI Agent](/assets/img/posts/jetdata-training/overtime6.webp){: width="500" height=""}
 _Overtime n8n AI Agent_
 
 Then we will use the AI Agent tool to check if overtime is eligible or not,  the AI agent use the ```Date & Time``` tool to be able to check the time whether it is outside work date/time or still inside the time frame.
 
-![Overtime n8n AI Agent Tool](/assets/img/posts/jetdata-training/overtime7.png){: width="500" height=""}
+![Overtime n8n AI Agent Tool](/assets/img/posts/jetdata-training/overtime7.webp){: width="500" height=""}
 _Overtime n8n AI Agent Tool_
 
 Last step is updating the record whether it is approved, or rejected, by using the ```searchUpdate``` tool.
 
-![searchUpdate Overtime Record](/assets/img/posts/jetdata-training/overtime8.png){: width="500" height=""}
+![searchUpdate Overtime Record](/assets/img/posts/jetdata-training/overtime8.webp){: width="500" height=""}
 _searchUpdate Overtime Record_
 
 Finally we're done!, check below for screenshot of the working UI & Backend.
 
-![Adding Record for Overtime Testing](/assets/img/posts/jetdata-training/overtime9.png){: width="500" height=""}
+![Adding Record for Overtime Testing](/assets/img/posts/jetdata-training/overtime9.webp){: width="500" height=""}
 _Adding Record for Overtime Testing_
 
-![Overtime UI](/assets/img/posts/jetdata-training/overtime10.png){: width="500" height=""}
+![Overtime UI](/assets/img/posts/jetdata-training/overtime10.webp){: width="500" height=""}
 _Overtime UI_
 
-![Overtime UI Generated Form](/assets/img/posts/jetdata-training/overtime11.png){: width="500" height=""}
+![Overtime UI Generated Form](/assets/img/posts/jetdata-training/overtime11.webp){: width="500" height=""}
 _Overtime UI Generated Form_
 
 
@@ -351,15 +351,15 @@ _Overtime UI Generated Form_
 
 First steps, of course, Forms!, we need to create the Form for the backend where it will hold the data, and the Form for Customized UI. For backend form I'll be naming it ```Bucket - Support``` and UI ```UI - Support```
 
-![Support Backend Form](/assets/img/posts/jetdata-training/supportticket1.png){: width="250" height=""}
+![Support Backend Form](/assets/img/posts/jetdata-training/supportticket1.webp){: width="250" height=""}
 _Creating Backend Support Form_
 
-![Support Frontend](/assets/img/posts/jetdata-training/supportticket2.png){: width="250" height=""}
+![Support Frontend](/assets/img/posts/jetdata-training/supportticket2.webp){: width="250" height=""}
 _Creating Frontend Support Form_
 
 After Forms is created, with the backend form, we can add the fields for the data that we want, below are the fields that I will use.
 
-![Support Ticket Fields Mapping](/assets/img/posts/jetdata-training/supportticket3.png){: width="500" height=""}
+![Support Ticket Fields Mapping](/assets/img/posts/jetdata-training/supportticket3.webp){: width="500" height=""}
 _Backend Support Form Fields Mapping_
 
 Now we can continue with the frontend Form, again we can customize the Form by right clicking the form ```Edit > Enable Customized Form > Modify Source```. inside the "Modify Source" you can use the exact code as mine below.
@@ -372,10 +372,10 @@ Now we can continue with the frontend Form, again we can customize the Form by r
 
 With all the JETData side completed, we can continue to the n8n side. n8n will be used for the workflow, generating responds, and managing the responded data back to JETData.
 
-![Support Ticket n8n Workflow](/assets/img/posts/jetdata-training/supportticket4.png){: width="500" height=""}
+![Support Ticket n8n Workflow](/assets/img/posts/jetdata-training/supportticket4.webp){: width="500" height=""}
 _Support Ticket n8n Workflow_
 
-![Support Ticket Chat Trigger](/assets/img/posts/jetdata-training/supportticket5.png){: width="500" height=""}
+![Support Ticket Chat Trigger](/assets/img/posts/jetdata-training/supportticket5.webp){: width="500" height=""}
 _Support Ticket Chat Trigger_
 
 For the AI Agent, I use two tools, addRecords and searchRecord. for the AI Agent, on Prompt User Message you can insert this:
@@ -395,31 +395,31 @@ you can guess and elaborate a bit more for the best practice for the issues and 
 
 This prompt will make the AI Agent use the ```userName``` that we will get from the chat in JETData, and the ```chatInput``` to be used for the 
 
-![Support Ticket AI Agent](/assets/img/posts/jetdata-training/supportticket6.png){: width="500" height=""}
+![Support Ticket AI Agent](/assets/img/posts/jetdata-training/supportticket6.webp){: width="500" height=""}
 _Support Ticket AI Agent_
 
 With the tool ```addRecord```, we will use POST method, and configure the query and body parameter. For the body parameter, just use the same name as what we have on fields mapping, and for the value just use ```Define automatically by the model```
 
-![addRecord Query Parameter](/assets/img/posts/jetdata-training/supportticket7.png){: width="500" height=""}
+![addRecord Query Parameter](/assets/img/posts/jetdata-training/supportticket7.webp){: width="500" height=""}
 _addRecord Tool Query Parameter_
 
-![addRecord Body Parameter](/assets/img/posts/jetdata-training/supportticket8.png){: width="500" height=""}
+![addRecord Body Parameter](/assets/img/posts/jetdata-training/supportticket8.webp){: width="500" height=""}
 _addRecord Tool Body Parameter_
 
 For the tool ```searchRecord```, we can use the API from the JETData to search for the record.
 
-![searchRecord Tool](/assets/img/posts/jetdata-training/supportticket9.png){: width="500" height=""}
+![searchRecord Tool](/assets/img/posts/jetdata-training/supportticket9.webp){: width="500" height=""}
 _searchRecord Tool Body Parameter_
 
 And We're Done!, now we can test the chatbot with creating a support ticket, with a simple description of the issues, and check whether the generated support ticket is logged into the backend form.
 
-![Using Support Ticket Chatbot](/assets/img/posts/jetdata-training/supportticket10.png){: width="500" height=""}
+![Using Support Ticket Chatbot](/assets/img/posts/jetdata-training/supportticket10.webp){: width="500" height=""}
 _Using Support Ticket Chatbot_
 
-![Generated Support Ticket](/assets/img/posts/jetdata-training/supportticket11.png){: width="500" height=""}
+![Generated Support Ticket](/assets/img/posts/jetdata-training/supportticket11.webp){: width="500" height=""}
 _Generated Support Ticket_
 
-![Logged Generated Support Ticket](/assets/img/posts/jetdata-training/supportticket12.png){: width="500" height=""}
+![Logged Generated Support Ticket](/assets/img/posts/jetdata-training/supportticket12.webp){: width="500" height=""}
 _Logged Generated Support Ticket_
 
 ## Conclusion

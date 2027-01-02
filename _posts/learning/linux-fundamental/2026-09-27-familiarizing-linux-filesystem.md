@@ -3,7 +3,7 @@ title: "Familiarizing Linux Filesystems"
 date: 2026-09-27 23:00:00 +0700
 categories: [Guide]
 tags: [Linux]
-image: /assets/img/posts/linux-filesystem/capture0.jpeg
+image: /assets/img/posts/linux-filesystem/capture0.webp
 alt: "Tux with directory"
 description: "Understand how Linux organizes, stores, and manages files from the directory tree to inodes and links."
 learning: true
@@ -160,7 +160,7 @@ This layout follows the [**Filesystem Hierarchy Standard (FHS)**](https://www.li
 > **Why this matters:** if you're familiar with it, you can guess where to look for a problem before you've ever touched a specific server. A service crashing? Check its config in `/etc` and its output in `/var/log`.
 {: .prompt-tip}
 
-![Overview of Unix Filesystem Layout](/assets/img/posts/linux-filesystem/capture1.jpeg)
+![Overview of Unix Filesystem Layout](/assets/img/posts/linux-filesystem/capture1.webp)
 _Check out the detail of the directory tree [HERE](https://en.wikipedia.org/wiki/Unix_filesystem#Conventional_directory_layout)_
 
 ---

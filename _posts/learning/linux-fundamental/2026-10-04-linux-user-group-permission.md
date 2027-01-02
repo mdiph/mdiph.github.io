@@ -3,7 +3,7 @@ title: "Who Are You?, I Cannot Let You In"
 date: 2026-10-04 20:00:00 +0700
 categories: [Guide]
 tags: [Linux]
-image: /assets/img/posts/linux-user-group-permission/capture0.jpeg
+image: /assets/img/posts/linux-user-group-permission/capture0.webp
 alt: "Tux with a padlock and a group of users"
 description: "Figure out how Linux decides who gets in and what they can do once inside: users, groups, sudo, and rwx permissions."
 learning: true

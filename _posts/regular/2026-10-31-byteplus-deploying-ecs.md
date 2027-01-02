@@ -3,7 +3,7 @@ title: "Deploying Your First ECS"
 date: 2026-10-31 20:20:00 +0700
 categories: [Guide]
 tags: [BytePlus, ECS, Cloud, Linux]
-image: /assets/img/posts/byteplus-deploy-ecs/capture0.jpeg   
+image: /assets/img/posts/byteplus-deploy-ecs/capture0.webp   
 alt: "Deploying compute service on BytePlus"
 description: "Quick guide on how to deploy your first ECS on BytePlus"
 pin: false
@@ -26,7 +26,7 @@ Below are the steps for deploying your very first instance inside BytePlus, I wi
 
 Before we can start choosing and deploying our instances, we obviously need to access BytePlus first.
 
-![BytePlus Site](/assets/img/posts/byteplus-deploy-ecs/capture1.jpeg)
+![BytePlus Site](/assets/img/posts/byteplus-deploy-ecs/capture1.webp)
 _BytePlus Site_
 
 ### **2. Accesing BytePlus Console**
@@ -35,24 +35,24 @@ _BytePlus Site_
 
 After accesing BytePlus, you can either click on the top right "**Console**" button, or access it through the subdomain.
 
-![BytePlus Console](/assets/img/posts/byteplus-deploy-ecs/capture2.jpeg)
+![BytePlus Console](/assets/img/posts/byteplus-deploy-ecs/capture2.webp)
 _BytePlus Console_
 
 ### **3. Find the Service**
 
 On your first time accessing the console, you'll need to search or find the service from all of the provided services in the console. Use the search bar and search for "ECS or elastic" or type the full service name, if you've ever visited any services in the console, the service will be listed under a section called "**Recently Visited Services**"
 
-![BytePlus Console](/assets/img/posts/byteplus-deploy-ecs/capture3.jpeg)
+![BytePlus Console](/assets/img/posts/byteplus-deploy-ecs/capture3.webp)
 _BytePlus Console_
 
 ### **4. ECS Dashboard**
 
 When the dashboard come up, you'll be shown the **overview dashboard**, you can either create your first instance from the button on overview dashboard, or you can create it from the instace sidebar.
 
-![BytePlus ECS Overview Dashboard](/assets/img/posts/byteplus-deploy-ecs/capture4.jpeg)
+![BytePlus ECS Overview Dashboard](/assets/img/posts/byteplus-deploy-ecs/capture4.webp)
 _BytePlus ECS Overview Dashboard_
 
-![BytePlus ECS Instance Sidebar](/assets/img/posts/byteplus-deploy-ecs/capture5.jpeg)
+![BytePlus ECS Instance Sidebar](/assets/img/posts/byteplus-deploy-ecs/capture5.webp)
 _BytePlus ECS Instance Sidebar_
 
 ---
@@ -63,14 +63,14 @@ _BytePlus ECS Instance Sidebar_
 
 I will make the instance configuration as separate steps, since BytePlus has done a really nice job of explaining what certain configuration does, what they are, how they will impact the cost, etc.
 
-![Instance creation overview](/assets/img/posts/byteplus-deploy-ecs/capture6.jpeg)
+![Instance creation overview](/assets/img/posts/byteplus-deploy-ecs/capture6.webp)
 _instance creation overview_
 
 ### **1. Basic Configuration**
 
 In the basic configuration section, there are two part that you can configure, which are **Billing Method** and **Region and AZ**.
 
-![Billing Method](/assets/img/posts/byteplus-deploy-ecs/capture7.jpeg)
+![Billing Method](/assets/img/posts/byteplus-deploy-ecs/capture7.webp)
 _Billing Method_
 
 #### Billing Method
@@ -81,7 +81,7 @@ In the billing method part, there are 3 total options you can choose before crea
 
 if you want a more detailed explanation, BytePlus already made the comparison table when you click the `?` button which explain it better than me.
 
-![Instance Billing Method Comparison](/assets/img/posts/byteplus-deploy-ecs/capture8.jpeg)
+![Instance Billing Method Comparison](/assets/img/posts/byteplus-deploy-ecs/capture8.webp)
 _Instance Billing Method Comparison | source: [BytePlus](https://docs.byteplus.com/en/docs/ecs/Billing-overview)_
 
 #### Region and AZ
@@ -89,7 +89,7 @@ _Instance Billing Method Comparison | source: [BytePlus](https://docs.byteplus.c
 
 For basic configuration steps, i'll be choosing pay as you go **billing method**, and Asia Pasific (Jakarta) **region**,and Asia Pasific (Jakarta) A for the **AZ**
 
-![Instance Basic Configuration](/assets/img/posts/byteplus-deploy-ecs/capture9.jpeg)
+![Instance Basic Configuration](/assets/img/posts/byteplus-deploy-ecs/capture9.webp)
 _Instance Basic Configuration_
 
 ### **2. Instance**
@@ -117,7 +117,7 @@ Below are the recommended instance type families for your business scenarios bas
 
 For now i'll be choosing the **General Purpose** option, and choosing the **ecs.g4i** for the family, and **ecs.g4i.large** as the instance type.
 
-![Instance Type](/assets/img/posts/byteplus-deploy-ecs/capture10.jpeg)
+![Instance Type](/assets/img/posts/byteplus-deploy-ecs/capture10.webp)
 _Instance Type Picker_
 
 ### **3. Mirror Image**
@@ -130,7 +130,7 @@ Now we continue with choosing Operating Systems (OS), BytePlus called this **Mir
 
 and after picking your image, there will be a dropdown section where you can choose your image version. For now, I'll be choosing **Debian** for the OS and for the version I'll be running the **Debian 12** version.
 
-![Mirror Image](/assets/img/posts/byteplus-deploy-ecs/capture11.jpeg)
+![Mirror Image](/assets/img/posts/byteplus-deploy-ecs/capture11.webp)
 _Mirror Image_
 
 
@@ -156,7 +156,7 @@ ok so after choosing the image, now we pick the storage configuration, oh yea al
 
 for this guide, I'll be choosing for the system volume an **ESSD storage type** and the performance level **PL0**.
 
-![Storage Configuration](/assets/img/posts/byteplus-deploy-ecs/capture12.jpeg)
+![Storage Configuration](/assets/img/posts/byteplus-deploy-ecs/capture12.webp)
 _Storage Configuration_
 
 ### **5. Network and Security Group**
@@ -169,14 +169,14 @@ Now we can move on to Network and security group configuration. there are a coup
 
 Since this is a simple deploy your first ECS guide, we'll be using just default VPC, Subnet, and Security Group for this guide.
 
-![Network and Security Group](/assets/img/posts/byteplus-deploy-ecs/capture13.jpeg)
+![Network and Security Group](/assets/img/posts/byteplus-deploy-ecs/capture13.webp)
 _Network and Security Group_
 
 ### **6. Public Network Access**
 
 Next is the configuration so that your instance have internet connection, the configuration that you need to choose is enabling the "**Assign Elastic IP (EIP)**". and the rest is self explanatory.
 
-![Public Network Access](/assets/img/posts/byteplus-deploy-ecs/capture14.jpeg)
+![Public Network Access](/assets/img/posts/byteplus-deploy-ecs/capture14.webp)
 _Public Network Access_
 
 ### **7. Login Method**
@@ -188,17 +188,17 @@ For Login Method, there will be 2 options that we can use for the **Login Creden
 
 for this guide, we will use Key Pair, when choosing this options, we can either create it from this instance configuration, or create key pair before doing the instance configuration.
 
-![Creating Key Pair](/assets/img/posts/byteplus-deploy-ecs/capture15.jpeg)
+![Creating Key Pair](/assets/img/posts/byteplus-deploy-ecs/capture15.webp)
 _Creating Key Pair_
 
-![Login Method](/assets/img/posts/byteplus-deploy-ecs/capture16.jpeg)
+![Login Method](/assets/img/posts/byteplus-deploy-ecs/capture16.webp)
 _Login Method_
 
 ### **8. Instance Configuration**
 
 Lastly, it's **Instance Configuration**, in this section we can put in our instance name, hostname, and changing the project.
 
-![Instance Configuration](/assets/img/posts/byteplus-deploy-ecs/capture17.jpeg)
+![Instance Configuration](/assets/img/posts/byteplus-deploy-ecs/capture17.webp)
 _Instance Configuration_
 
 
@@ -206,7 +206,7 @@ _Instance Configuration_
 
 After the last instance configuration, on the right side of the dashboard there will be **Configuration Details** where you can see all the configuration that we've done and the price for it. To deploy just click **Buy Now**.
 
-![Configuration Details Overview](/assets/img/posts/byteplus-deploy-ecs/capture18.jpeg)
+![Configuration Details Overview](/assets/img/posts/byteplus-deploy-ecs/capture18.webp)
 _Configuration Details Overview_
 
 ---
@@ -215,17 +215,17 @@ _Configuration Details Overview_
 
 With the configuration process done, you'll be given a new page saying that the instance is submitted, and you can check it on the console.
 
-![Instance Submitted Page](/assets/img/posts/byteplus-deploy-ecs/capture19.jpeg)
+![Instance Submitted Page](/assets/img/posts/byteplus-deploy-ecs/capture19.webp)
 _Instance Submitted Page_
 
-![Instance Deployed](/assets/img/posts/byteplus-deploy-ecs/capture20.jpeg)
+![Instance Deployed](/assets/img/posts/byteplus-deploy-ecs/capture20.webp)
 _Instance Deployed_
 
 ## **Connecting to Instance**
 
 So now after the instance is up and running, we can try accesing the instance, we gonna use ssh for this
 
-![Instance SSH Connect](/assets/img/posts/byteplus-deploy-ecs/capture21.jpeg)
+![Instance SSH Connect](/assets/img/posts/byteplus-deploy-ecs/capture21.webp)
 _Instance SSH Connect_
 
 ## **Finish**

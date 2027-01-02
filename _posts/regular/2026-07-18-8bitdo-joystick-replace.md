@@ -3,7 +3,7 @@ title: "8BitDo SN30 Pro - Joystick Replace"
 date: 2026-07-18 18:00:00 +0700
 categories: [Guide]
 tags: [diy, controller]
-image: /assets/img/posts/sn30pro-joystick-replace/capture0.jpeg
+image: /assets/img/posts/sn30pro-joystick-replace/capture0.webp
 alt: "Controller Joystick Replacement Guide"
 description: "8BitDo SN30 Pro Joystick Replace Guide"
 pin: false
@@ -19,7 +19,7 @@ pin: false
 
 To keep it quick and simple, this guide will go through a step-by-step process on how to replace the old and crusty joystick with a new and silky smooth one (do note that I'm not replacing the switches, but only the thumbgrip/joystick cap thingy)
 
-![Joystick Crusty Condition](/assets/img/posts/sn30pro-joystick-replace/capture0crusty.jpeg)
+![Joystick Crusty Condition](/assets/img/posts/sn30pro-joystick-replace/capture0crusty.webp)
 _Joystick Crusty Condition_
 
 ---
@@ -37,13 +37,13 @@ Below is a list of items that are needed to perform the replacement:
 
 Below are some example joystick replacement alternatives that are compatible with SN30 Pro:
 
-![Joystick Height Differences](/assets/img/posts/sn30pro-joystick-replace/capture1.jpeg)
+![Joystick Height Differences](/assets/img/posts/sn30pro-joystick-replace/capture1.webp)
 _Joystick Height Differences_
 
-![Original Joystick Diameter](/assets/img/posts/sn30pro-joystick-replace/capture2.jpeg)
+![Original Joystick Diameter](/assets/img/posts/sn30pro-joystick-replace/capture2.webp)
 _Original Joystick Diameter_
 
-![Original Joystick Inside](/assets/img/posts/sn30pro-joystick-replace/capture3.jpeg)
+![Original Joystick Inside](/assets/img/posts/sn30pro-joystick-replace/capture3.webp)
 _Original Joystick Inside_
 
 
@@ -75,21 +75,21 @@ Compatibility is very important because if the joysticks are slightly bigger tha
 
 ### 1. Unscrew the back cover
 
-![Unscrew Back Cover](/assets/img/posts/sn30pro-joystick-replace/capture4.jpeg)
+![Unscrew Back Cover](/assets/img/posts/sn30pro-joystick-replace/capture4.webp)
 _Unscrew Back Cover_
 
 Unscrew the back cover. There are 5 total screws for the back cover. The screws are called **Torx T6 Screws**
 
 ### 2. Unscrew the breakout board of the joystick switch
 
-![Unscrew Breakout Board](/assets/img/posts/sn30pro-joystick-replace/capture5.jpeg)
+![Unscrew Breakout Board](/assets/img/posts/sn30pro-joystick-replace/capture5.webp)
 _Unscrew Breakout Board_
 
 Unscrew the breakout board, it is held down by 4 screws shown in the picture.
 
 ### 3. Pull the battery from the tape
 
-![Remove Battery From Tape](/assets/img/posts/sn30pro-joystick-replace/capture6.jpeg)
+![Remove Battery From Tape](/assets/img/posts/sn30pro-joystick-replace/capture6.webp)
 _Remove Battery From Tape_
 
 > **Be very careful** when trying to pull out the battery to not get it punctured
@@ -99,7 +99,7 @@ Pull out the battery from the tape.
 
 ### 4. Pull out the breakout board and the joystick (be careful)
 
-![Pull Out The Breakout Board](/assets/img/posts/sn30pro-joystick-replace/capture7.jpeg)
+![Pull Out The Breakout Board](/assets/img/posts/sn30pro-joystick-replace/capture7.webp)
 _Pull Out The Breakout Board_
 
 > **Be very careful** with the breakout board ribbon cable
@@ -109,14 +109,14 @@ Pull out the breakout board to reveal the joystick.
 
 ### 5. Replace the joystick
 
-![Replace The Joystick](/assets/img/posts/sn30pro-joystick-replace/capture8.jpeg)
+![Replace The Joystick](/assets/img/posts/sn30pro-joystick-replace/capture8.webp)
 _Replace The Joystick_
 
 Replace the original joystick with the compatible one, then screw the breakout board and back cover back on (basically repeating steps 1 & 2)
 
 ### 6. Finish
 
-![Replaced Joystick](/assets/img/posts/sn30pro-joystick-replace/capture9.jpeg)
+![Replaced Joystick](/assets/img/posts/sn30pro-joystick-replace/capture9.webp)
 _Replaced Joystick_
 
 **AND IT'S DONE!**
